@@ -3,6 +3,8 @@ Por conveniencia:
 
 [API da Psych original](https://shadowmario.github.io/psychengine.lua/)
 
+[API da PsychWiki](https://github.com/MemeFlavor/PsychWiki/wiki/)
+
 [Changelog da Psych Mint](https://github.com/inky03/PsychEngineMint/blob/mod/docs/CHANGELOG.md)
 
 ***
