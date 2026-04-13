@@ -4,7 +4,7 @@
 
 
 
-## Nomes
+## O que renomear
 
 * **`custom_events`**: Agora se escreve como `events`.
 * **`custom_notetypes`**: Agora se escreve como `notetypes`.
@@ -12,7 +12,7 @@
 ***
 
 
-## Paths
+## O que mudar nos paths
 
 * `events`, `notetypes` e `scripts` vão diretamente para **`data`**. Colocando tudo sobre coding lá.
 
