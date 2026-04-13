@@ -20,3 +20,8 @@
 
 ![paths](https://i.imgur.com/rilaFt5.png)
 
+***
+
+* Após estas mudanças, sua música supostamente irá funcionar certinho!
+
+![alt](https://i.imgur.com/QqSQvxG.jpeg)
