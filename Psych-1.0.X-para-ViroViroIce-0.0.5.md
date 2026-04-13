@@ -1,8 +1,10 @@
 ![viroviroice](https://i.imgur.com/oyANqk0.jpeg)
-
-## Converter o seu mod de Psych Engine para ViroViroIce
-
+> _AVISO, AQUI ESTÁ APENAS AS MUDANÇAS QUE A MILY (eu) COLOQUEI ENQUANTO ESCREVO ISSO, A ENGINE AINDA NÃO TEM TODAS ESSAS MUDANÇAS._
 ***
+
+
+
+## Nomes
 
 * **`custom_events`**: Agora se escreve como `events`.
 * **`custom_notetypes`**: Agora se escreve como `notetypes`.
@@ -10,4 +12,11 @@
 ***
 
 
-mais coisa
+## Paths
+
+* `events`, `notetypes` e `scripts` vão diretamente para **`data`**. Colocando tudo sobre coding lá.
+
+* os charts agora estarão em `songs`. Com a seguinte formatação:
+
+![paths](https://i.imgur.com/rilaFt5.png)
+
