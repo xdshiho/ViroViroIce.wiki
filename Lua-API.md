@@ -199,10 +199,36 @@ Substitui o "\_" pelo nome de qualquer um dos callbacks já listados a cima. Adi
 Exemplo:
 ```lua
 addButtonToBox('funnyButton', 'funnyBox', 'Aba 1')
-addInputTextToBox('funnyInputText', 'funnyBox', 'Aba 2'))
-addSliderToBox('funnySlider', 'funnyBox', 'Aba 3'))
-addCheckBoxToBox('funnyCheckBox', 'funnyBox', 'Aba 1'))
-addNumericStepperToBox('funnyNumStepper', 'funnyBox', 'Aba 69'))
+addInputTextToBox('funnyInputText', 'funnyBox', 'Aba 2')
+addSliderToBox('funnySlider', 'funnyBox', 'Aba 3')
+addCheckBoxToBox('funnyCheckBox', 'funnyBox', 'Aba 1')
+addNumericStepperToBox('funnyNumStepper', 'funnyBox', 'Aba 69')
+```
+
+***
+
+### getInputTextString(tag:String)
+
+Retorna o texto da [caixa de texto](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#makeluainputtexttagstring-textopadr%C3%A3ostring-tamanhoint-larguraint-xfloat-yfloat) da `tag` fornecida.
+
+* **`tag`**: Tag da caixa de texto.
+
+Exemplo:
+```lua
+debugPrint('getInputTextString('funnyInputText')) -- vai printar o texto que estiver escrito na caixa de texto com a tag de "funnyInputText"
+```
+
+***
+
+### isInputTextOnFocus(tag:String)
+
+Retorna se a [caixa de texto](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#makeluainputtexttagstring-textopadr%C3%A3ostring-tamanhoint-larguraint-xfloat-yfloat) está selecionada ou não.
+
+* **`tag`**: Tag da caixa de texto.
+
+Exemplo:
+```lua
+setProperty('cpuControlled', isInputTextOnFocus('funnyInputText')) -- botplay é ativado caso esteja escrevendo algo na caixa de texto com a tag de "funnyInputText"
 ```
 
 ***
