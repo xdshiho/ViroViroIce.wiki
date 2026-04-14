@@ -174,7 +174,7 @@ addLuaNumericStepper('funnyNumStepper')
 > add_ToBox(tag:String, caixa:String, aba:String)
 
 Substitui o "\_" pelo nome de qualquer um dos callbacks já listados a cima. Adiciona a `tag` a uma `caixa` na `aba` fornecida.
-(Não deve ser usado com [addLua_]())
+(Não deve ser usado com [addLua_](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#-))
 
 * **`tag`**: Tag da coisa que cê quer adicionar.
 * **`caixa`**: Em qual caixa cê quer adicionar.
