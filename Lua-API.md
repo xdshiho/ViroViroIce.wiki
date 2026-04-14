@@ -96,7 +96,7 @@ makeLuaInputText('funnyInputText', 'blah blah texto padrão', 8, 200, 0, 0)
 
 ### makeLuaSlider(tag:String, nome:String, minimo:Float, máximo:Float, padrão:Float, largura:Int, x:Float, y:Float)
 
-Cria um slider com o `nome` e um valor `minimo` e `máximo` fornecido. Chama [onSliderChanged](url) quando o valor é mudado.
+Cria um slider com o `nome` e um valor `minimo` e `máximo` fornecido. Chama [onSliderChanged](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#onsliderchangedtagstring-valuefloat) quando o valor é mudado.
 
 * **`tag`**: Tag do seu slider.
 * **`nome`**: O texto que terá em cima do slider.
