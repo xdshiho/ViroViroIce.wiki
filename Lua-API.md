@@ -22,7 +22,7 @@ Por conveniencia:
 
 ## Callbacks
 
-> makeLuaBox(tag:String, abas:Array\<String\>, abaPadrão:String, largura:Int, altura:Int, x:Float, y:Float)
+### makeLuaBox(tag:String, abas:Array\<String\>, abaPadrão:String, largura:Int, altura:Int, x:Float, y:Float)
 
 Cria uma caixa com as `abas` fornecidadas. Adicione coisas nele com [add_ToBox](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#-1).
 
@@ -44,7 +44,7 @@ makeLuaBox('funnyBox', {'Aba 1', 'Aba 2', 'Aba 3'}, 'Aba 2', 300, 280, 0, 0)
 
 ***
 
-> makeLuaButton(tag:String, nome:String, largura:Int, altura:Int, x:Float, y:Float)
+### makeLuaButton(tag:String, nome:String, largura:Int, altura:Int, x:Float, y:Float)
 
 Cria um botão com o `nome` fornecido. Chama [onButtonPressed](url) quando pressionado.
 
@@ -64,7 +64,7 @@ makeLuaButton('funnyButton', 'Botão', 100, 40, 0, 0)
 
 ***
 
-> makeLuaInputText(tag:String, textoPadrão:String, tamanho:Int, largura:Int, x:Float, y:Float)
+### makeLuaInputText(tag:String, textoPadrão:String, tamanho:Int, largura:Int, x:Float, y:Float)
 
 Cria uma caixa de texto, pode ter um `textoPadrão` se quiser.
 
@@ -84,7 +84,7 @@ makeLuaInputText('funnyInputText', 'blah blah texto padrão', 8, 200, 0, 0)
 
 ***
 
-> makeLuaSlider(tag:String, nome:String, minimo:Float, máximo:Float, padrão:Float, largura:Int, x:Float, y:Float)
+### makeLuaSlider(tag:String, nome:String, minimo:Float, máximo:Float, padrão:Float, largura:Int, x:Float, y:Float)
 
 Cria um slider com o `nome` e um valor `minimo` e `máximo` fornecido. Chama [onSliderChanged](url) quando o valor é mudado.
 
@@ -106,7 +106,7 @@ makeLuaSlider('funnySlider', 'Slider', 0, 1, 0.5, 200, 0, 0)
 
 ***
 
-> makeLuaCheckBox(tag:String, nome:String, padrão:Bool, tamanho:Int, x:Float, y:Float)
+### makeLuaCheckBox(tag:String, nome:String, padrão:Bool, tamanho:Int, x:Float, y:Float)
 
 Cria uma check box com o `nome` fornecido. Retorna `false` por padrão.
 
@@ -126,7 +126,7 @@ makeLuaCheckBox('funnyCheckBox', 'Check Box', true, 100, 0, 0)
 
 ***
 
-> makeLuaNumericStepper(tag:String, step:Float, decimal:Int, minimo:Float, máximo:Float, padrão:Float, tamanho:Int, x:Float, y:Float, usarPorcentagem:Bool)
+### makeLuaNumericStepper(tag:String, step:Float, decimal:Int, minimo:Float, máximo:Float, padrão:Float, tamanho:Int, x:Float, y:Float, usarPorcentagem:Bool)
 
 Cria um numeric stepper com o valor `minimo` e `máximo` fornecido. Um dia vai chamar onNumericStepperChange quando o valor é mudado. (se eu descobrir como, use `getProperty('tag.value')` por enquanto xd)
 
@@ -150,8 +150,7 @@ makeLuaNumericStepper('funnyNumStepper', 0.1, 1, 0, 1, 1, 60, 0, 0, false)
 
 ***
 
-### .
-> addLua_(tag:String, colocarNaFrente:Bool)
+### addLua_(tag:String, colocarNaFrente:Bool)
 
 Substitui o "\_" pelo nome de qualquer um dos callbacks já listados a cima, funciona exatamente igual ao `addLuaSprite`.
 
@@ -171,8 +170,8 @@ addLuaNumericStepper('funnyNumStepper')
 
 ***
 
-> add_ToBox(tag:String, caixa:String, aba:String)
-### -
+### add_ToBox(tag:String, caixa:String, aba:String)
+
 Substitui o "\_" pelo nome de qualquer um dos callbacks já listados a cima. Adiciona a `tag` a uma `caixa` na `aba` fornecida.
 
 (Não deve ser usado com [addLua_](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#-))
