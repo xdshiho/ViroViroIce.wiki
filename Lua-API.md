@@ -190,7 +190,7 @@ addLuaNumericStepper('funnyNumStepper')
 
 Substitui o "\_" pelo nome de qualquer um dos callbacks já listados a cima. Adiciona a `tag` a uma `caixa` na `aba` fornecida.
 
-(Não deve ser usado se [addLua_](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#addlua_tagstring-colocarnafrentebool) já tiver sido usado!! use um ou outro por favor!!)
+(Não deve ser usado se a `tag` já tiver sido usada com [addLua_](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#addlua_tagstring-colocarnafrentebool)!! use um ou outro por favor!!)
 
 * **`tag`**: Tag da coisa que cê quer adicionar.
 * **`caixa`**: Em qual caixa cê quer adicionar.
