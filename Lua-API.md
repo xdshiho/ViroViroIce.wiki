@@ -24,7 +24,7 @@ Por conveniencia:
 
 ### makeLuaBox(tag:String, abas:Array\<String\>, abaPadrão:String, largura:Int, altura:Int, x:Float, y:Float)
 
-Cria uma caixa com as `abas` fornecidadas. Adicione coisas nele com [add_ToBox](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#-1).
+Cria uma caixa com as `abas` fornecidadas. Adicione coisas nele com [add_ToBox](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#add_toboxtagstring-caixastring-abastring).
 
 * **`tag`**: Tag da sua caixa.
 * **`abas`**: As abas que a caixa irá ter.
@@ -174,19 +174,17 @@ addLuaNumericStepper('funnyNumStepper')
 
 Substitui o "\_" pelo nome de qualquer um dos callbacks já listados a cima. Adiciona a `tag` a uma `caixa` na `aba` fornecida.
 
-(Não deve ser usado com [addLua_](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#-))
+(Não deve ser usado se [addLua_](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#addlua_tagstring-colocarnafrentebool) já tiver sido usado!! use um ou outro por favor!!)
 
 * **`tag`**: Tag da coisa que cê quer adicionar.
 * **`caixa`**: Em qual caixa cê quer adicionar.
-* **`caixa`**: Em qual caixa cê quer adicionar.
+* **`aba`**: Em qual aba da caixa cê quer adicionar.
 
 Exemplo:
 ```lua
-addLuaBox('funnyBox', true)
-addLuaButton('funnyButton')
-addLuaInputText('funnyInputText')
-addLuaSlider('funnySlider')
-addLuaCheckBox('funnyCheckBox')
-addLuaNumericStepper('funnyNumStepper')
--- adiciona a porra toda kkkkkkk
+addButtonToBox('funnyButton', 'funnyBox', 'Aba 1')
+addInputTextToBox('funnyInputText', 'funnyBox', 'Aba 2'))
+addSliderToBox('funnySlider', 'funnyBox', 'Aba 3'))
+addCheckBoxToBox('funnyCheckBox', 'funnyBox', 'Aba 1'))
+addNumericStepperToBox('funnyNumStepper', 'funnyBox', 'Aba 69'))
 ```
