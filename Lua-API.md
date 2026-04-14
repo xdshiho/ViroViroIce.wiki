@@ -24,7 +24,7 @@ Por conveniencia:
 
 > makeLuaBox(tag:String, abas:Array\<String\>, abaPadrão:String, largura:Int, altura:Int, x:Float, y:Float)
 
-Cria uma caixa com as `abas` fornecidadas. Adicione coisas nele com [add_ToBox](url).
+Cria uma caixa com as `abas` fornecidadas. Adicione coisas nele com [add_ToBox](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#-1).
 
 * **`tag`**: Tag da sua caixa.
 * **`abas`**: As abas que a caixa irá ter.
@@ -150,7 +150,7 @@ makeLuaNumericStepper('funnyNumStepper', 0.1, 1, 0, 1, 1, 60, 0, 0, false)
 
 ***
 
-### -
+### .
 > addLua_(tag:String, colocarNaFrente:Bool)
 
 Substitui o "\_" pelo nome de qualquer um dos callbacks já listados a cima, funciona exatamente igual ao `addLuaSprite`.
@@ -172,8 +172,9 @@ addLuaNumericStepper('funnyNumStepper')
 ***
 
 > add_ToBox(tag:String, caixa:String, aba:String)
-
+### -
 Substitui o "\_" pelo nome de qualquer um dos callbacks já listados a cima. Adiciona a `tag` a uma `caixa` na `aba` fornecida.
+
 (Não deve ser usado com [addLua_](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#-))
 
 * **`tag`**: Tag da coisa que cê quer adicionar.
