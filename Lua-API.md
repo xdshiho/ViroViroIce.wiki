@@ -147,3 +147,46 @@ makeLuaNumericStepper('funnyNumStepper', 0.1, 1, 0, 1, 1, 60, 0, 0, false)
 ```
 
 <img width="83" height="23" alt="image" src="https://github.com/user-attachments/assets/a2607080-6810-4805-ab34-582c801a5d7a" /> _Um numeric stepper com a tag "funnyNumStepper" com o tamanho de 60, step de 0.1, minimo de 0, máximo de 1 com valor padrão de 1 na posição 0, 0._
+
+***
+
+### -
+> addLua_(tag:String, colocarNaFrente:Bool)
+
+Substitui o "\_" pelo nome de qualquer um dos callbacks já listados a cima, funciona exatamente igual ao `addLuaSprite`.
+
+* **`tag`**: Tag da coisa que cê quer adicionar.
+* **`colocarNaFrente`**: Se o que cê quer adicionar deve ser adicionado na frente de tudo ou não.
+
+Exemplo:
+```lua
+addLuaBox('funnyBox', true)
+addLuaButton('funnyButton')
+addLuaInputText('funnyInputText')
+addLuaSlider('funnySlider')
+addLuaCheckBox('funnyCheckBox')
+addLuaNumericStepper('funnyNumStepper')
+-- adiciona a porra toda kkkkkkk
+```
+
+***
+
+> add_ToBox(tag:String, caixa:String, aba:String)
+
+Substitui o "\_" pelo nome de qualquer um dos callbacks já listados a cima. Adiciona a `tag` a uma `caixa` na `aba` fornecida.
+(Não deve ser usado com [addLua_]())
+
+* **`tag`**: Tag da coisa que cê quer adicionar.
+* **`caixa`**: Em qual caixa cê quer adicionar.
+* **`caixa`**: Em qual caixa cê quer adicionar.
+
+Exemplo:
+```lua
+addLuaBox('funnyBox', true)
+addLuaButton('funnyButton')
+addLuaInputText('funnyInputText')
+addLuaSlider('funnySlider')
+addLuaCheckBox('funnyCheckBox')
+addLuaNumericStepper('funnyNumStepper')
+-- adiciona a porra toda kkkkkkk
+```
