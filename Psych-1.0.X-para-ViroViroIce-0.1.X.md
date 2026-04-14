@@ -14,7 +14,7 @@
 
 ## O que mudar nos paths
 
-* `events`, `notetypes` e `scripts` vão diretamente para **`data`**. Colocando tudo sobre coding lá.
+* `events`, `characters`, `notetypes` e `scripts` vão diretamente para **`data`**. Colocando tudo sobre coding lá.
 
 * os charts agora estarão em `songs`. Com a seguinte formatação:
 
