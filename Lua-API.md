@@ -7,6 +7,10 @@ Por conveniencia:
 
 [Changelog da Psych Mint](https://github.com/inky03/PsychEngineMint/blob/mod/docs/CHANGELOG.md)
 
+
+Pule para alguma sessão da wiki:
+[Variáveis](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#vari%C3%A1veis) | [Callbacks](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API/_edit#callbacks) | [Funções](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#fun%C3%A7%C3%B5es)
+
 ***
 
 ## Variáveis
@@ -34,6 +38,8 @@ Cria uma caixa com as `abas` fornecidadas. Adicione coisas nele com [add_ToBox](
 * **`x`**: A posição horizontal da caixa.
 * **`y`**: A posição vertical da caixa.
 
+Adicione usando [addLuaBox](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#addlua_tagstring-colocarnafrentebool).
+
 Exemplo:
 ```lua
 makeLuaBox('funnyBox', {'Aba 1', 'Aba 2', 'Aba 3'}, 'Aba 2', 300, 280, 0, 0)
@@ -46,7 +52,7 @@ makeLuaBox('funnyBox', {'Aba 1', 'Aba 2', 'Aba 3'}, 'Aba 2', 300, 280, 0, 0)
 
 ### makeLuaButton(tag:String, nome:String, largura:Int, altura:Int, x:Float, y:Float)
 
-Cria um botão com o `nome` fornecido. Chama [onButtonPressed](url) quando pressionado.
+Cria um botão com o `nome` fornecido. Chama [onButtonPressed](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#onbuttonpressedtagstring) quando pressionado.
 
 * **`tag`**: Tag do seu botão.
 * **`nome`**: O texto que terá no centro do botão.
@@ -54,6 +60,8 @@ Cria um botão com o `nome` fornecido. Chama [onButtonPressed](url) quando press
 * **`altura`**: A altura/tamanho vertical do botão. (não use Float!!!)
 * **`x`**: A posição horizontal do botão.
 * **`y`**: A posição vertical do botão.
+
+Adicione usando [addLuaButton](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#addlua_tagstring-colocarnafrentebool).
 
 Exemplo:
 ```lua
@@ -74,6 +82,8 @@ Cria uma caixa de texto, pode ter um `textoPadrão` se quiser.
 * **`largura`**: O quão largo a caixa de texto deve ser.
 * **`x`**: A posição horizontal da caixa de texto.
 * **`y`**: A posição vertical da caixa de texto.
+
+Adicione usando [addLuaInputText](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#addlua_tagstring-colocarnafrentebool).
 
 Exemplo:
 ```lua
@@ -97,6 +107,8 @@ Cria um slider com o `nome` e um valor `minimo` e `máximo` fornecido. Chama [on
 * **`x`**: A posição horizontal do slider.
 * **`y`**: A posição vertical do slider.
 
+Adicione usando [addLuaSlider](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#addlua_tagstring-colocarnafrentebool).
+
 Exemplo:
 ```lua
 makeLuaSlider('funnySlider', 'Slider', 0, 1, 0.5, 200, 0, 0)
@@ -108,7 +120,7 @@ makeLuaSlider('funnySlider', 'Slider', 0, 1, 0.5, 200, 0, 0)
 
 ### makeLuaCheckBox(tag:String, nome:String, padrão:Bool, tamanho:Int, x:Float, y:Float)
 
-Cria uma check box com o `nome` fornecido. Retorna `false` por padrão.
+Cria uma check box com o `nome` fornecido. Chama [onCheckBoxChecked](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#oncheckboxcheckedtagstring) quando marcado/desmarcado.
 
 * **`tag`**: Tag da seu check box.
 * **`nome`**: O texto que terá do lado da check box.
@@ -116,6 +128,8 @@ Cria uma check box com o `nome` fornecido. Retorna `false` por padrão.
 * **`tamanho`**: O tamanho da check box.
 * **`x`**: A posição horizontal da check box.
 * **`y`**: A posição vertical da check box.
+
+Adicione usando [addLuaCheckBox](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#addlua_tagstring-colocarnafrentebool).
 
 Exemplo:
 ```lua
@@ -140,6 +154,8 @@ Cria um numeric stepper com o valor `minimo` e `máximo` fornecido. Um dia vai c
 * **`x`**: A posição horizontal do numeric stepper.
 * **`y`**: A posição vertical do numeric stepper.
 * **`usarPorcentagem`**: Se for `true` o número será mostrado em forma de porcentagem. **_(OPCIONAL)_**
+
+Adicione usando [addLuaNumericStepper](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#addlua_tagstring-colocarnafrentebool).
 
 Exemplo:
 ```lua
@@ -187,4 +203,53 @@ addInputTextToBox('funnyInputText', 'funnyBox', 'Aba 2'))
 addSliderToBox('funnySlider', 'funnyBox', 'Aba 3'))
 addCheckBoxToBox('funnyCheckBox', 'funnyBox', 'Aba 1'))
 addNumericStepperToBox('funnyNumStepper', 'funnyBox', 'Aba 69'))
+```
+
+***
+
+## Funções
+
+### onButtonPressed(tag:String)
+
+Quando um [botão](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#makeluabuttontagstring-nomestring-larguraint-alturaint-xfloat-yfloat) é apertado está função é chamada usando a `tag` desse `botão`.
+
+Exemplo:
+```lua
+function onButtonPressed(tag)
+    if tag == 'funnyButton' then
+        setProperty('boyfriend.visible', not getProperty('boyfriend.visible')) -- se o botão com a tag "funnyButton" for pressionado a visibilidade do boyfriend é mudada
+    end
+end
+```
+
+***
+
+### onSliderChanged(tag:String, value:Float)
+
+Quando o valor de um [slider](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#makeluaslidertagstring-nomestring-minimofloat-m%C3%A1ximofloat-padr%C3%A3ofloat-larguraint-xfloat-yfloat) é mudado está função é chamada usando a `tag` desse `slider` pegue o valor atual dele com `value`.
+
+Exemplo:
+```lua
+function onSliderChanged(tag, value)
+    if tag == 'funnySlider' then
+        setProperty('playbackRate', value) -- muda a velocidade do jogo para o valor do slider com a tag "funnySlider"
+    end
+end
+```
+
+***
+
+### onCheckBoxChecked(tag:String)
+
+Quando um [check box](https://github.com/xdshiho/ViroViroIce/wiki/Lua-API#makeluacheckboxtagstring-nomestring-padr%C3%A3obool-tamanhoint-xfloat-yfloat) é marcada ou desmarcado está função é chamada usando a `tag` desse `check box`.
+
+Exemplo:
+```lua
+local minhaVar = false
+
+function onCheckBoxChecked(tag)
+    if tag == 'funnyCheckBox' then
+        minhaVar = getProperty('funnyCheckBox.checked') -- quando o check box com a tag de "funnyCheckBox" é macado/desmarcado "minhaVar" muda de valor (sim usar getProperty é meio paia mas tô vendo um jeito melhor de fazer isso!!)
+    end
+end
 ```
