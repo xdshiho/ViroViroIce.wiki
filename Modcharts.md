@@ -6,12 +6,23 @@ ah e os exemplos em Hscript é puramente enfeite pq ainda nn testei lol
 
 todos os modcharts são arquivos ou em `.lua`, ou (provavelmente) `.hx` que irão ser colocados como scripts normais.
 
+<img width="1280" height="720" alt="Screenshot_18" src="https://github.com/user-attachments/assets/6d8e6b0a-181e-440b-a221-6f014af82511" />
+
+> use este [Endless D'sides Port](https://filecat.net/f/p5S2Lg/Endless%20D'sides%20Port.mp3) de exemplo em como se fazer um modchart.
+
+
 ***
 
 ### addModchart(modchart:String):Void
 Adiciona os modcharts que pretende usar nas músicas. Elas não são ativas desde o começo, sendo apenas colocadas.
 
 exemplos: `drunk`, `invert`, `beat`, `flip`, `zigzag`, etc.
+
+por padrão, uma mensagem de debug irá aparecer no canto da tela afirmando todos os modcharts que foram ativados com sucesso.
+
+<img width="327" height="33" alt="image" src="https://github.com/user-attachments/assets/0ecc0696-9b27-441c-8b69-7aa4bd598e3c" />
+
+> Pode ser desativado nas configurations do `backendMily.lua`.
 
 * Lua Script
 ```lua
