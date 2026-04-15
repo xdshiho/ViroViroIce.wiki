@@ -6,7 +6,7 @@ ah e os exemplos em Hscript é puramente enfeite pq ainda nn testei lol
 
 todos os modcharts são arquivos ou em `.lua`, ou (provavelmente) `.hx` que irão ser colocados como scripts normais.
 
-<img width="1280" height="720" alt="Screenshot_18" src="https://github.com/user-attachments/assets/6d8e6b0a-181e-440b-a221-6f014af82511" />
+<p align="center"><img width="640" height="360" alt="Screenshot_18" src="https://github.com/user-attachments/assets/6d8e6b0a-181e-440b-a221-6f014af82511" />
 
 > use este [Endless D'sides Port](https://filecat.net/f/p5S2Lg/Endless%20D'sides%20Port.mp3) de exemplo em como se fazer um modchart.
 
