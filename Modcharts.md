@@ -35,7 +35,7 @@ function onCreatePost():Void {
 ***
 
 ### easeModchart(modchart:String, intensity:Dynamic, duration:Float, ?ease:String = 'linear'):String
-adiciona os modcharts que pretende usar nas músicas.
+Faz um tween de um modchart na música.
 
 * Lua Script
 ```lua
@@ -56,6 +56,53 @@ function onStepHit():Void {
 
 ***
 
-### setModchart(mod:String, value:Dynamic):Void
+### setModchart(modchart:String, value:Dynamic):Void
+Seta o valor de um modchart.
 
-deu preguiça meu bem
+* Lua Script
+```lua
+function onStepHit()
+     if curStep == 64 then
+          setModchart('drunk', 1.5, 4);
+     end
+end
+```
+* Hscript
+```haxe
+function onStepHit():Void {
+    if (curStep == 64) {
+        game.setModchart('drunk', 1.5, 4);
+    }
+}
+```
+
+***
+
+### clearModchart(modchart:String):Void
+
+Remove um modchart.
+
+* Lua Script
+```lua
+local ron = true
+function onCreatePost(elapsed)
+     if ron then
+          clearModchart('zigzag');
+     else
+     end
+end
+```
+
+* Hscript
+```haxe
+var ron:Bool = true;
+
+function onCreatePost() {
+    if (ron) {
+        game.clearModchart("zigzag");
+    } else {
+          //eu vou parar de oclocar hx por agora, nem sei se funciona e nn quero passar info desinformação oof
+    }
+}
+```
+
