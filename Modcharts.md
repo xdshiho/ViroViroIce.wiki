@@ -13,6 +13,33 @@ todos os modcharts são arquivos ou em `.lua`, ou (provavelmente) `.hx` que irã
 
 ***
 
+# Callbacks
+
+Os callbacks agora tem nomes diferentes. Unicamente para os modcharts. Portanto, aqui estão as suas funções e etc:
+
+| Original | Agora se torna | Modchart |
+|------------------|----------------|-------------|
+| `function onCreate()` | → | `function modChartCreate()` |
+| `function onCreatePost()` | → | `function modChartCreatePost()` |
+| `function onUpdate()` | → | `function modChartUpdate()` |
+| `function onUpdatePost()` | → | `function modChartUpdatePost()` |
+| `function onBeatHit()` | → | `function modChartBeatHit()` |
+| `function onStepHit()` | → | `function modChartStepHit()` |
+| `function onSectionHit()` | → | `function modChartSectionHit()` |
+| `function onMoveCamera(focus)` | → | `function modChartFocus(focus)` |
+| `function goodNoteHit(id, nd, nt, sus)` | → | `function modChartBFNote(id, nd, nt, sus)` |
+| `function opponentNoteHit(id, nd, nt, sus)` | → | `function modChartDADNote(id, nd, nt, sus)` |
+| `function goodNoteHitPre(id, nd, nt, sus)` | → | `function modChartBFNotePre(id, nd, nt, sus)` |
+| `function opponentNoteHitPre(id, nd, nt, sus)` | → | `function modChartDADNotePre(id, nd, nt, sus)` |
+| `function noteMiss(id, nd, nt, sus)` | → | `function modChartMiss(id, nd, nt, sus)` |
+| `function noteMissPress(id, nd, nt, sus)` | → | `function modChartMissPress(id, nd, nt, sus)` |
+| `function onSongStart()` | → | `function modChartSongStart()` |
+> provavelmente esqueci algum btw
+
+***
+
+# Funções
+
 ### addModchart(modchart:String):Void
 Adiciona os modcharts que pretende usar nas músicas. Elas não são ativas desde o começo, sendo apenas colocadas.
 
@@ -117,3 +144,5 @@ function onCreatePost() {
 }
 ```
 
+
+***
