@@ -1,4 +1,4 @@
-# Mily's Modcharting Backend FR???!
+# Mily's Modcharting Backend FR???! <img width="23" height="29" alt="Icon-newtenma" src="https://github.com/user-attachments/assets/eaa98734-ffe7-4794-8746-1b38d0f5bc76" />
 
 (tudo está sendo testado em um modfolder contendo apenas a Endless (D-sides). Futuramente uma Wiki com um doc mais bem explicado irá aparecer aqui!)
 
