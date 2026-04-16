@@ -13,7 +13,7 @@ todos os modcharts são arquivos ou em `.lua`, ou (provavelmente) `.hx` que irã
 
 ***
 
-# Callbacks
+# Callbacks <img width="23" height="29" alt="Icon-newtenma" src="https://github.com/user-attachments/assets/eaa98734-ffe7-4794-8746-1b38d0f5bc76" />
 
 Os callbacks agora tem nomes diferentes. Unicamente para os modcharts. Portanto, aqui estão as suas funções e etc:
 
@@ -38,7 +38,7 @@ Os callbacks agora tem nomes diferentes. Unicamente para os modcharts. Portanto,
 
 ***
 
-# Funções
+# Funções <img width="23" height="29" alt="Icon-newtenma" src="https://github.com/user-attachments/assets/eaa98734-ffe7-4794-8746-1b38d0f5bc76" />
 
 ### addModchart(modchart:String):Void
 Adiciona os modcharts que pretende usar nas músicas. Elas não são ativas desde o começo, sendo apenas colocadas.
@@ -144,13 +144,55 @@ function onCreatePost() {
 }
 ```
 
-
 ***
 
-# Modifiers
+# Modifiers <img width="23" height="29" alt="Icon-newtenma" src="https://github.com/user-attachments/assets/eaa98734-ffe7-4794-8746-1b38d0f5bc76" />
 
 * `Drunk`
 > Faz as notas ficar balançandinho. Melhor qualidade: (https://imgur.com/a/D4H2IG1)
 
 <img width="479" height="270" alt="2026-04-1600-58-27online-video-cutter com-ezgif com-video-to-gif-converter (2) (2)" src="https://github.com/user-attachments/assets/9b031342-953f-4703-9bca-2283d20a6602" />
 
+* `Float`
+> Faz as notas ficarem com um efeito flutuante (Strum apenas). Melhor qualidade: (https://imgur.com/a/D4H2IG1)
+
+<img width="479" height="270" alt="2026-04-1600-58-27online-video-cutter com-ezgif com-video-to-gif-converter (2) (2)" src="https://github.com/user-attachments/assets/9b031342-953f-4703-9bca-2283d20a6602" />
+
+* `Zigzag`
+> Faz as notas que sobem fazerem um zigzag dependendo da intensidade (Notes apenas). Melhor qualidade: (https://imgur.com/a/D4H2IG1)
+
+<img width="479" height="270" alt="2026-04-1600-58-27online-video-cutter com-ezgif com-video-to-gif-converter (2) (2)" src="https://github.com/user-attachments/assets/9b031342-953f-4703-9bca-2283d20a6602" />
+
+* `Invert`
+> Inverte a ordem das notas, fazendo com que fiquem espelhadas. Normalmente combinada com um tween. Melhor qualidade: (https://imgur.com/a/D4H2IG1)
+
+<img width="479" height="270" alt="2026-04-1600-58-27online-video-cutter com-ezgif com-video-to-gif-converter (2) (2)" src="https://github.com/user-attachments/assets/9b031342-953f-4703-9bca-2283d20a6602" />
+
+* `Dash`
+> Faz as notas subirem numa velocidade, e na metade do caminho, avançam no Strum, ainda estando no rítmo. Melhor qualidade: (https://imgur.com/a/D4H2IG1)
+
+<img width="479" height="270" alt="2026-04-1600-58-27online-video-cutter com-ezgif com-video-to-gif-converter (2) (2)" src="https://github.com/user-attachments/assets/9b031342-953f-4703-9bca-2283d20a6602" />
+
+***
+
+# Kick Shots <img width="23" height="29" alt="Icon-newtenma" src="https://github.com/user-attachments/assets/eaa98734-ffe7-4794-8746-1b38d0f5bc76" />
+
+* `Spin`
+> Faz o strum girar. Melhor qualidade: (https://imgur.com/a/D4H2IG1)
+
+<img width="479" height="270" alt="2026-04-1600-58-27online-video-cutter com-ezgif com-video-to-gif-converter (2) (2)" src="https://github.com/user-attachments/assets/9b031342-953f-4703-9bca-2283d20a6602" />
+
+* `SpinZ`
+> Faz o strum girar no eixo Z. Melhor qualidade: (https://imgur.com/a/D4H2IG1)
+
+<img width="479" height="270" alt="2026-04-1600-58-27online-video-cutter com-ezgif com-video-to-gif-converter (2) (2)" src="https://github.com/user-attachments/assets/9b031342-953f-4703-9bca-2283d20a6602" />
+
+* `Beat`
+> Faz o strum dar um pulso aleatoriamente no kick. Melhor qualidade: (https://imgur.com/a/D4H2IG1)
+
+<img width="479" height="270" alt="2026-04-1600-58-27online-video-cutter com-ezgif com-video-to-gif-converter (2) (2)" src="https://github.com/user-attachments/assets/9b031342-953f-4703-9bca-2283d20a6602" />
+
+* `earthquake`
+> Faz o strum tremer. Melhor qualidade: (https://imgur.com/a/D4H2IG1)
+
+<img width="479" height="270" alt="2026-04-1600-58-27online-video-cutter com-ezgif com-video-to-gif-converter (2) (2)" src="https://github.com/user-attachments/assets/9b031342-953f-4703-9bca-2283d20a6602" />
