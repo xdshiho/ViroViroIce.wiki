@@ -150,7 +150,7 @@ function onCreatePost() {
 # Modifiers
 
 * `Drunk`
-> Faz as notas ficar balançandinho
+> Faz as notas ficar balançandinho. Melhor qualidade: (https://imgur.com/a/D4H2IG1)
 
 <img width="479" height="270" alt="2026-04-1600-58-27online-video-cutter com-ezgif com-video-to-gif-converter (2) (2)" src="https://github.com/user-attachments/assets/9b031342-953f-4703-9bca-2283d20a6602" />
 
