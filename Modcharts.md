@@ -150,5 +150,5 @@ function onCreatePost() {
 # Modifiers
 
 * Drunk
-<img width="479" height="270" alt="2026-04-1600-58-27online-video-cutter com-ezgif com-video-to-gif-converter (2) (2)" src="https://github.com/user-attachments/assets/503af57e-bc60-4569-9836-28b8259e45bc" />
+![Drunk Showcase](https://i.imgur.com/HVwzTJY.gif)
 
