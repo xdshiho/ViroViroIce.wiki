@@ -43,7 +43,7 @@ Os callbacks agora tem nomes diferentes. Unicamente para os modcharts. Portanto,
 ### addModchart(modchart:String):Void
 Adiciona os modcharts que pretende usar nas músicas. Elas não são ativas desde o começo, sendo apenas colocadas.
 
-exemplos: `drunk`, `invert`, `beat`, `flip`, `zigzag`, etc.
+exemplos: `drunk`, `invert`, `beat`, `flip`, `zigzag`, etc. Saiba mais [aqui!](https://github.com/xdshiho/ViroViroIce/wiki/Modcharts#Modifiers)!
 
 por padrão, uma mensagem de debug irá aparecer no canto da tela afirmando todos os modcharts que foram ativados com sucesso.
 
@@ -146,3 +146,9 @@ function onCreatePost() {
 
 
 ***
+
+# Modifiers
+
+* Drunk
+<img width="479" height="270" alt="2026-04-1600-58-27online-video-cutter com-ezgif com-video-to-gif-converter (2) (2)" src="https://github.com/user-attachments/assets/503af57e-bc60-4569-9836-28b8259e45bc" />
+
