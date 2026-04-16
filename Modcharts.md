@@ -1,10 +1,8 @@
 # Mily's Modcharting Backend FR???! <img width="23" height="29" alt="Icon-newtenma" src="https://github.com/user-attachments/assets/eaa98734-ffe7-4794-8746-1b38d0f5bc76" />
 
-(tudo está sendo testado em um modfolder contendo apenas a Endless (D-sides). Futuramente uma Wiki com um doc mais bem explicado irá aparecer aqui!)
+* Os modcharts são uma parte importante da engine. Sendo uma das primeiras coisas à serem 100% implementadas de forma exclusiva na mesma.     A engine tem como foco principal em `.lua` atualmente. Pretendemos expandir futuramente.
 
-ah e os exemplos em Hscript é puramente enfeite pq ainda nn testei lol
-
-todos os modcharts são arquivos ou em `.lua`, ou (provavelmente) `.hx` que irão ser colocados como scripts normais.
+* Os arquivos de modchart serão colocados na pasta `songs/songName/modchart.lua`. O nome terá que ser esse, ou se não, ele não é lido corretamente. Os modcharts tem suas prórpias variáveis também de acordo com o que elas querem representar.
 
 <p align="center"><img width="640" height="360" alt="Screenshot_18" src="https://github.com/user-attachments/assets/6d8e6b0a-181e-440b-a221-6f014af82511" />
 
@@ -12,6 +10,15 @@ todos os modcharts são arquivos ou em `.lua`, ou (provavelmente) `.hx` que irã
 
 
 ***
+
+# Variáveis <img width="23" height="29" alt="Icon-newtenma" src="https://github.com/user-attachments/assets/eaa98734-ffe7-4794-8746-1b38d0f5bc76" />
+
+* **`BF_Strum`** = Strum de notas do Player
+* **`DAD_Strum`** = Strum de notas do Opponent
+* **`Strum_Gen`** = Strum das notas
+
+***
+
 
 # Callbacks <img width="23" height="29" alt="Icon-newtenma" src="https://github.com/user-attachments/assets/eaa98734-ffe7-4794-8746-1b38d0f5bc76" />
 
@@ -54,7 +61,7 @@ por padrão, uma mensagem de debug irá aparecer no canto da tela afirmando todo
 * Lua Script
 ```lua
 
-function onCreatePost()
+function modChartCreatePost()
      addModchart('drunk');
      addModchart('beat');
      addModchart('zigzag');
@@ -63,7 +70,7 @@ end
 * Hscript
 ```haxe
 
-function onCreatePost():Void {
+function modChartCreatePost():Void {
     game.addModchart('drunk');
     game.addModchart('beat');
     game.addModchart('zigzag');
@@ -77,7 +84,7 @@ Faz um tween de um modchart na música.
 
 * Lua Script
 ```lua
-function onStepHit()
+function modChartStepHit()
      if curStep == 128 then
           easeModchart('drunk', 1.5, 4, 'linear');
      end
@@ -85,7 +92,7 @@ end
 ```
 * Hscript
 ```haxe
-function onStepHit():Void {
+function modChartStepHit():Void {
     if (curStep == 128) {
         game.easeModchart('drunk', 1.5, 4, 'linear');
     }
@@ -99,7 +106,7 @@ Seta o valor de um modchart.
 
 * Lua Script
 ```lua
-function onStepHit()
+function modChartStepHit()
      if curStep == 64 then
           setModchart('drunk', 1.5, 4);
      end
@@ -107,7 +114,7 @@ end
 ```
 * Hscript
 ```haxe
-function onStepHit():Void {
+function modChartStepHit():Void {
     if (curStep == 64) {
         game.setModchart('drunk', 1.5, 4);
     }
@@ -123,7 +130,7 @@ Remove um modchart.
 * Lua Script
 ```lua
 local ron = true
-function onCreatePost(elapsed)
+function modChartCreatePost(elapsed)
      if ron then
           clearModchart('zigzag');
      else
@@ -135,7 +142,7 @@ end
 ```haxe
 var ron:Bool = true;
 
-function onCreatePost() {
+function modChartCreatePost() {
     if (ron) {
         game.clearModchart("zigzag");
     } else {
