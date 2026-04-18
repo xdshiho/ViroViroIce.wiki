@@ -1,5 +1,3 @@
-# Psych 1.0.X para ViroViroIce 0.1.X
-
 ## O que renomear
 
 * **`custom_events`**: Agora se escreve como `events`.
