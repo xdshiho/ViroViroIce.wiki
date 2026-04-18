@@ -1,18 +1,24 @@
-# Mily's Modcharting Backend FR???! <img width="23" height="29" alt="Icon-newtenma" src="https://github.com/user-attachments/assets/eaa98734-ffe7-4794-8746-1b38d0f5bc76" />
 
+<p align="center"><img width="1002" height="557" alt="mily mc itm v3-3" src="https://github.com/user-attachments/assets/230d5d74-51dc-4878-8a37-0f78e7318e96" />
 
-<p align="center">UM REVAMP LOGO EM BREVE COM O MODCHART BACKEND V3.3 ESTARÁ VINDO.
-
-* Os modcharts são uma parte importante da engine. Sendo uma das primeiras coisas à serem 100% implementadas de forma exclusiva na mesma.     A engine tem como foco principal em `.lua` atualmente. Pretendemos expandir futuramente.
-
-* Os arquivos de modchart serão colocados na pasta `songs/songName/modchart.lua`. O nome terá que ser esse, ou se não, ele não é lido corretamente. Os modcharts tem suas prórpias variáveis também de acordo com o que elas querem representar.
-
-<p align="center"><img width="640" height="360" alt="Screenshot_18" src="https://github.com/user-attachments/assets/6d8e6b0a-181e-440b-a221-6f014af82511" />
-
-> use este [Endless D'sides Port](https://filecat.net/f/p5S2Lg/Endless%20D'sides%20Port.mp3) de exemplo em como se fazer um modchart.
+<p align="center"><b> Uma ferramenta de modcharting 100% em Lua, desenvolvida especialmente para esta engine. Um sistema livre, poderoso e de código aberto, criado para facilitar o modcharting em músicas de <a href="https://ninja-muffin24.itch.io/funkin">Friday Night Funkin'</a>. </b></p>
 
 
 ***
+
+## O que é Mily MC ITM?
+
+* [**Mily MC ITM**](https://github.com/xdshiho/ViroViroIce/wiki/Modcharts/) _(abreviação de Mily Modcharting: Into the Music)_ é um sistema de modcharting para Friday Night Funkin', desenvolvido utilizando a [API de Lua da Psych Engine](https://gamebanana.com/mods/309789) e projetado especificamente para a engine [ViroViroIce](https://github.com/xdshiho/ViroViroIce).
+
+> * Facilidade e agilidade
+> * API própria
+> * Lésbica
+> * Inúmeras animações matemáticas iradas
+> * Customização praticamente infinita
+> * Suporte a modifiers customizados<sup>[[1]](https://github.com/xdshiho/ViroViroIce/wiki/Modcharts#kick-shots-)</sup>
+
+
+
 
 # Variáveis <img width="23" height="29" alt="Icon-newtenma" src="https://github.com/user-attachments/assets/eaa98734-ffe7-4794-8746-1b38d0f5bc76" />
 
