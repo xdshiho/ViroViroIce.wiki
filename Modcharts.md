@@ -1,7 +1,7 @@
 # Mily's Modcharting Backend FR???! <img width="23" height="29" alt="Icon-newtenma" src="https://github.com/user-attachments/assets/eaa98734-ffe7-4794-8746-1b38d0f5bc76" />
 
 
-<p align="center"> # UM REVAMP LOGO EM BREVE COM O MODCHART BACKEND V3.3 ESTARÁ VINDO.
+<p align="center">UM REVAMP LOGO EM BREVE COM O MODCHART BACKEND V3.3 ESTARÁ VINDO.
 
 * Os modcharts são uma parte importante da engine. Sendo uma das primeiras coisas à serem 100% implementadas de forma exclusiva na mesma.     A engine tem como foco principal em `.lua` atualmente. Pretendemos expandir futuramente.
 
