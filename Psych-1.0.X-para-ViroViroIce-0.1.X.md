@@ -1,8 +1,4 @@
-![viroviroice](https://i.imgur.com/oyANqk0.jpeg)
-> _AVISO, AQUI ESTÁ APENAS AS MUDANÇAS QUE A MILY (eu) COLOQUEI ENQUANTO ESCREVO ISSO, A ENGINE AINDA NÃO TEM TODAS ESSAS MUDANÇAS._
-***
-
-
+# Psych 1.0.X para ViroViroIce 0.1.X
 
 ## O que renomear
 
