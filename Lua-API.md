@@ -279,3 +279,39 @@ function onCheckBoxChecked(tag)
     end
 end
 ```
+***
+
+## Funções de Shader
+
+### setCameraShader(camera:String, shader:String)
+
+Aplica um shader na câmera específica.
+
+Exemplo:
+```lua
+initLuaShader("blur"); -- Shader engraçado
+
+setCameraShader("camGame", "blur"); -- Câmera engraçada
+```
+
+***
+
+### removeCameraShader(camera:String)
+
+Remove o shader em uma câmera específica.
+
+Exemplo:
+```lua
+removeCameraShader("camGame", "blur"); -- tchau Câmera engraçada
+```
+
+***
+
+### doTweenShader(tag:String, obj:String, shader:String, prop:String, value:Float, duration:Float, ease:String = "linear")
+
+Faz o tween de um shader.
+
+Exemplo:
+```lua
+doTweenShader('seios', 'camGame', 'intensity', 1, 0.5, "cubeOut"); -- legal
+```
