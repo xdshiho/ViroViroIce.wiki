@@ -283,6 +283,8 @@ end
 
 ## Funções de Shader
 
+as funções de shader foram completamente alteradas. Ainda possibilita o uso do modo antigo da Psych Engine, porém agora teve uma total repaginação de tudo e como funciona.
+
 ### setCameraShader(camera:String, shader:String)
 
 Aplica um shader na câmera específica.
