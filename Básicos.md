@@ -1,6 +1,6 @@
 # Como adicionar um personagem
 
-> Aqui os personagens são quase os mesmos da Psych Engine. Porém não custa nada falar um pouco mais sobre.
+> Aqui os personagens são quase os mesmos da Psych Engine, tanto que são suportados os personagens da Psych. Porém tem algumas diferenças que vale a pena ser dita.
 
 ![char](https://i.imgur.com/0QvIdJm.png)
 * A primeira coisa a se fazer é apertar `7` (ou qualquer que seja sua configuração de keybinds no `debug1`) para abrir esta tela chamada de **Master Editor Menu**. Descendo um pouco, você irá se deparar com um texto escrito **Character Editor**, e é lá onde você irá fazer seu personagem. O menu se parecerá mais ou menos com isso aqui:
